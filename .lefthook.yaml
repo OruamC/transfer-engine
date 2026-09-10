@@ -1,0 +1,6 @@
+pre-commit:
+  parallel: true
+  commands:
+    security-check:
+      glob: "*"
+      run: pwsh -NoProfile -ExecutionPolicy Bypass -File scripts/security-check.ps1

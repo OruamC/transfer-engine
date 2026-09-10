@@ -35,3 +35,14 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Segredos (constitution/.opencode) ###
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+application-secrets.*
+application-local.*
